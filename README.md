@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Jade
-- 🍧 I’m interested in computational communication
-- 😎 I’m currently learning python!
-- 📫 How to reach me: chenyu1012@outlook.com
+- 🍧 I’m interested in AI, human-computer interaction & creative coding
+- 😎 I’m currently exploring ways to create and coexist with technology!
+- 📫 How to reach me: chenyu11051123@outlook.com
 
 
 <!---
